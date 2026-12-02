@@ -1,0 +1,22 @@
+# Optional self-check when LIMETRY_* secrets exist on this repo.
+# Default: no-op without secrets so Marketplace clones stay green.
+name: smoke
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - action.yml
+      - examples/**
+      - policies/**
+
+jobs:
+  action-yml:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate action metadata exists
+        run: |
+          test -f action.yml
+          grep -q 'name: Limetry CI Privilege Gate' action.yml
