@@ -1,6 +1,6 @@
 # Limetry CI Privilege Gate
 
-[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Limetry%20CI-orange?logo=github)](https://github.com/marketplace?type=actions&query=Limetry+CI+Privilege+Gate)
+[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Limetry%20CI-orange?logo=github)](https://github.com/marketplace/actions/limetry-ci-privilege-gate)
 [![npm](https://img.shields.io/npm/v/@limetry/ci)](https://www.npmjs.com/package/@limetry/ci)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
