@@ -68,7 +68,7 @@ limetry policy apply --file policies/deploy.json
 - Contact: [limetry.org/contact](https://limetry.org/contact) · hello@limetry.org
 - Privacy: [limetry.org/privacy](https://limetry.org/privacy)
 - Issues: [github.com/limetry/limetry-ci/issues](https://github.com/limetry/limetry-ci/issues)
-- Library source: [`@limetry/ci` in limetry/limetry](https://github.com/limetry/limetry/tree/main/packages/ci)
+- Implementation package: [`@limetry/ci` on npm](https://www.npmjs.com/package/@limetry/ci) (developed in the [limetry monorepo](https://github.com/limetry/limetry/tree/main/packages/ci); this repo is the Marketplace Action)
 
 ## License
 
