@@ -19,7 +19,7 @@ Fastest path — token attached to your Limetry Cloud account:
 
 ```bash
 npm install -g @limetry/cli
-limetry setup --yes
+limetry setup
 # Cloud defaults → browser opens limetry.com → sign in / sign up
 limetry token create --name github-actions --scopes policy:evaluate actions:record
 # or https://app.limetry.com/app/tokens after setup
